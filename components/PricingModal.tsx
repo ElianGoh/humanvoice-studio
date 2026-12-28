@@ -65,7 +65,7 @@ export default function PricingModal({
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-4xl rounded-2xl border border-dark-700/70 bg-dark-950/95 p-6 md:p-8 shadow-2xl max-h-[90vh] overflow-y-auto"
+        className="relative w-full max-w-4xl rounded-2xl border border-dark-700 bg-slate-950 text-white p-6 md:p-8 shadow-2xl max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         <button
